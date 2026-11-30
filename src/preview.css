@@ -1,0 +1,11 @@
+.preview-mark {
+  display: grid;
+  width: 36px;
+  height: 53px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 18px 18px 4px 4px;
+  font: 500 24px/1 var(--display);
+  letter-spacing: 0;
+}
